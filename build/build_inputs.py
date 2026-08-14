@@ -85,7 +85,7 @@ sheet(wb, "Property by Location",
       note=(f"Owned property at average net book value. Leased property is included at "
             f"{a.LEASE_CAPITALIZATION} times annual rent, which is the multiple the firm has used "
             f"consistently."))
-wb.save(f"{OUT}/PayrollAndProperty.xlsx")
+wb.save(f"{OUT}/FactorData.xlsx")
 print("spreadsheets written")
 
 # ------------------------------------------------ 3. state rule table -----
